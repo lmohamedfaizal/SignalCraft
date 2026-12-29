@@ -1,0 +1,6 @@
+{
+  "name": "SignalCraft - Cozy Rail Simulator & Academy",
+  "description": "A cozy railway operations and engineering simulator featuring Computer-Based Interlocking, Automatic Train Control (ATP/ATO), and Centralized Traffic Supervision with interactive tutorials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
